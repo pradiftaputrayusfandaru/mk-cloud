@@ -1,0 +1,40 @@
+
+# Node Modules
+node_modules/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build
+dist/
+build/
+
+# Vite
+.vite/
+
+# Prisma
+backend/prisma/dev.db
+backend/prisma/dev.db-journal
+
+# Backup
+backend_backup/
+
+# Archive
+linux-4.13.11.tar.xz
+
+# Temporary files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Sensitive or unreviewed files
+users.txt
